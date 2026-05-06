@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudyForge — AI-Powered Study &amp; Productivity Platform for Students</title>
+  <meta name="description" content="StudyForge helps students manage assignments, organize notes, track deadlines, and study smarter with AI-powered productivity tools built for college life." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="index.html" aria-label="StudyForge home">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          StudyForge
+        </a>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a class="btn btn--primary" href="pricing.html">Start free</a>
+        </div>
+        <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">For students, by students</span>
+          <h1>Study smarter, <span class="accent">not later.</span></h1>
+          <p class="hero__lead">StudyForge is the AI-powered study OS that turns scattered notes, surprise deadlines, and group-chat chaos into one calm plan you'll actually follow.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="pricing.html">Start free — no card needed</a>
+            <a class="btn btn--outline btn--lg" href="features.html">Tour features</a>
+          </div>
+          <div class="hero__meta">
+            <span>Free for full-time students</span>
+            <span>Works on web, iOS &amp; Android</span>
+            <span>FERPA-friendly</span>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="mock mock--main">
+            <div class="flex" style="justify-content: space-between;">
+              <strong style="font-family:var(--font-display); color: var(--navy-900);">This week</strong>
+              <span class="badge badge--accent">3 due soon</span>
+            </div>
+            <div class="mock-row"><span class="dot"></span> CS 240 — Project milestone <time>Tue</time></div>
+            <div class="mock-row"><span class="dot dot--blue"></span> Biology 110 — Lab report <time>Wed</time></div>
+            <div class="mock-row"><span class="dot dot--green"></span> Spanish — Vocab quiz <time>Fri</time></div>
+            <div>
+              <div class="flex" style="justify-content: space-between; font-size: .82rem; color: var(--ink-500); margin-bottom: 6px;">
+                <span>Weekly study goal</span><span>11h 20m / 15h</span>
+              </div>
+              <div class="mock-progress"><i style="width: 72%;"></i></div>
+            </div>
+          </div>
+          <div class="mock mock--side">
+            <h4>Forge AI</h4>
+            <small style="color: var(--amber-400); font-family: var(--font-mono); font-size: .75rem; letter-spacing: .08em;">SUGGESTED PLAN</small>
+            <div class="ai-bubble">Block <strong>Tue 4–6pm</strong> for the CS milestone — your focus is highest after lunch and you're free both nights.</div>
+          </div>
+          <div class="mock--badge">+24% focus this week</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Logos strip ===== -->
+    <section>
+      <div class="container">
+        <div class="logos">
+          <p class="logos__caption">Trusted by study groups at 120+ campuses</p>
+          <span class="logo-mark"><span class="glyph"></span> Northgate U</span>
+          <span class="logo-mark"><span class="glyph"></span> Riverside College</span>
+          <span class="logo-mark"><span class="glyph"></span> Westwood Tech</span>
+          <span class="logo-mark"><span class="glyph"></span> Hartwell Institute</span>
+          <span class="logo-mark"><span class="glyph"></span> Bayview State</span>
+          <span class="logo-mark"><span class="glyph"></span> Pinegrove A&amp;M</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Everything in one place</span>
+          <h2>A planner, a notebook, and a tutor — sharing one brain.</h2>
+          <p class="lead">Six tools designed for the way college actually works: messy syllabi, group projects, last-minute changes, and the occasional all-nighter.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="feature">
+            <span class="feature__icon">A</span>
+            <h3>Assignment Hub</h3>
+            <p>Drop in a syllabus PDF and we'll auto-create every deadline, weight every grade, and remind you before things slip.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon feature__icon--accent">N</span>
+            <h3>Smart Notes</h3>
+            <p>Type, scribble, or import. Forge AI organizes notes by class, surfaces the right page during study sessions, and writes flashcards on demand.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon">F</span>
+            <h3>Focus Sessions</h3>
+            <p>Pomodoro timers, distraction blocking, and ambient soundscapes — built into the same app where your homework lives.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon feature__icon--accent">G</span>
+            <h3>Group Study</h3>
+            <p>Shared boards, real-time notes, and async voice rooms keep your study group on the same page without another chat app.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon">P</span>
+            <h3>Plan with AI</h3>
+            <p>Tell Forge what's due. It builds a realistic week, balances workload, and adjusts when life happens — because it always does.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon feature__icon--accent">I</span>
+            <h3>Insights</h3>
+            <p>See what time of day you focus best, which subjects need more time, and how your habits trend over the semester.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits split ===== -->
+    <section class="section">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Why students switch</span>
+          <h2>Less juggling. More learning.</h2>
+          <p class="lead">You shouldn't need five apps to survive a semester. StudyForge replaces the sticky notes, the calendar, the flashcard tool, and the group chat — without replacing how you already think.</p>
+          <ul class="benefit-list">
+            <li><div><strong>One source of truth.</strong> Every class, deadline, and note lives in one searchable place.</div></li>
+            <li><div><strong>AI that respects your brain.</strong> Suggestions, never autopilot. You stay in the driver's seat.</div></li>
+            <li><div><strong>Built for collaboration.</strong> Invite a study group in one click — no accounts required to view.</div></li>
+            <li><div><strong>Privacy-first.</strong> Your notes never train public models. Export or delete anytime.</div></li>
+          </ul>
+        </div>
+        <div class="split__visual">
+          <div class="dash__cards" style="grid-template-columns: 1fr 1fr;">
+            <div class="card" style="padding: 18px;">
+              <div class="label">Focus this week</div>
+              <div class="num">11.4h</div>
+              <div class="delta">+18% vs. last week</div>
+            </div>
+            <div class="card" style="padding: 18px;">
+              <div class="label">On-time rate</div>
+              <div class="num">96%</div>
+              <div class="delta">+4 pts</div>
+            </div>
+            <div class="card" style="padding: 18px;">
+              <div class="label">Notes captured</div>
+              <div class="num">82</div>
+              <div class="delta">across 5 classes</div>
+            </div>
+            <div class="card" style="padding: 18px;">
+              <div class="label">Avg. quiz score</div>
+              <div class="num">88</div>
+              <div class="delta">+6 pts</div>
+            </div>
+          </div>
+          <div style="margin-top: 18px;">
+            <div class="chart" aria-hidden="true">
+              <span class="bar" style="height: 38%;"></span>
+              <span class="bar" style="height: 56%;"></span>
+              <span class="bar" style="height: 44%;"></span>
+              <span class="bar peak" style="height: 78%;"></span>
+              <span class="bar" style="height: 62%;"></span>
+              <span class="bar" style="height: 70%;"></span>
+              <span class="bar" style="height: 50%;"></span>
+            </div>
+            <div class="chart-x"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats ===== -->
+    <section class="section section--navy section--tight">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">By the numbers</span>
+          <h2 style="color:#fff;">Real students. Real semesters.</h2>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num"><span data-count="48000" data-suffix="+">0</span></div>
+            <div class="stat__label">Active students</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><span data-count="1.2" data-suffix="M+">0</span></div>
+            <div class="stat__label">Assignments tracked</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><span data-count="96" data-suffix="%">0</span></div>
+            <div class="stat__label">On-time submission rate</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><span data-count="4.8" data-suffix="/5">0</span></div>
+            <div class="stat__label">App store rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Word of mouth</span>
+          <h2>Loved by people who hate study apps.</h2>
+        </div>
+        <div class="grid grid--3">
+          <figure class="tcard">
+            <blockquote class="tcard__quote">I used to track homework in three different places. Now I just open StudyForge first thing in the morning and the day plans itself. I haven't missed a deadline all semester.</blockquote>
+            <figcaption class="tcard__author">
+              <span class="avatar" aria-hidden="true">MR</span>
+              <div>
+                <div class="tcard__name">Maya R.</div>
+                <div class="tcard__role">Junior · Biomedical Engineering</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="tcard">
+            <blockquote class="tcard__quote">The AI doesn't write my essays — it just helps me see my week clearly. Best $0 I've ever spent on a study tool, and the group boards saved our capstone team.</blockquote>
+            <figcaption class="tcard__author">
+              <span class="avatar avatar--a" aria-hidden="true">DK</span>
+              <div>
+                <div class="tcard__name">Daniel K.</div>
+                <div class="tcard__role">Senior · Computer Science</div>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="tcard">
+            <blockquote class="tcard__quote">I'm a parent going back for my degree at 34. StudyForge made it possible to juggle classes, work, and kids without losing my mind. It feels like it was made for me.</blockquote>
+            <figcaption class="tcard__author">
+              <span class="avatar avatar--b" aria-hidden="true">PA</span>
+              <div>
+                <div class="tcard__name">Priya A.</div>
+                <div class="tcard__role">Returning student · Public Health</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA Banner ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Your next semester starts on the right foot.</h2>
+            <p>Free forever for students. Set up your dashboard in under 4 minutes — drop in a syllabus to see the magic.</p>
+          </div>
+          <div class="cta-banner__actions">
+            <a class="btn btn--accent btn--lg" href="pricing.html">Start free</a>
+            <a class="btn btn--ghost btn--lg" style="color:#fff;" href="features.html">Tour features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="nav__brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            StudyForge
+          </a>
+          <p>The calm, AI-powered study OS for students who want to actually enjoy college.</p>
+          <form id="newsletter" class="form" novalidate aria-label="Newsletter">
+            <div class="field">
+              <label for="nl-email" style="color:#fff;">Get monthly study tips</label>
+              <div style="display:flex; gap:8px;">
+                <input id="nl-email" type="email" name="email" placeholder="you@school.edu" required style="flex:1;" />
+                <button type="submit" class="btn btn--accent">Join</button>
+              </div>
+              <p class="err" style="color: var(--amber-400);"></p>
+            </div>
+            <p class="form__success">Thanks — check your inbox to confirm.</p>
+          </form>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul class="footer__list">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer__list">
+            <li><a href="resources.html">Study blog</a></li>
+            <li><a href="resources.html">Templates</a></li>
+            <li><a href="resources.html">Student guides</a></li>
+            <li><a href="contact.html">Help center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer__list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer__list">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&#169; <span id="year">2025</span> StudyForge Labs. Built as a college project.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

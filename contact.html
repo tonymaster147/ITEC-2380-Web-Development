@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — StudyForge</title>
+  <meta name="description" content="Get in touch with the StudyForge team. Support, partnerships, press, and student feedback." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="index.html" aria-label="StudyForge home">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          StudyForge
+        </a>
+        <ul class="nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a class="btn btn--primary" href="pricing.html">Start free</a>
+        </div>
+        <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-header">
+      <div class="container">
+        <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Contact</li></ol>
+        <span class="eyebrow">Say hello</span>
+        <h1>We'd love to hear from you.</h1>
+        <p class="lead">Questions, feedback, partnership ideas, or campus rollouts — every message gets a real human reply within one business day.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div style="max-width: 680px; margin-inline: auto;">
+          <div class="card" style="padding: 36px;">
+            <h2 style="margin-top: 0;">Send us a message</h2>
+            <p class="muted">Required fields are marked with an asterisk (<span aria-hidden="true">*</span>).</p>
+            <form id="contact-form" class="form" novalidate aria-describedby="contact-success">
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Full name *</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                  <p class="err" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email *</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                  <p class="err" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="school">School or program *</label>
+                  <input id="school" name="school" type="text" placeholder="Northgate U — Computer Science" required />
+                  <p class="err" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="topic">Topic *</label>
+                  <select id="topic" name="topic" required>
+                    <option value="">Choose a topic&#x2026;</option>
+                    <option value="support">Account &amp; support</option>
+                    <option value="campus">Campus rollout</option>
+                    <option value="press">Press &amp; media</option>
+                    <option value="partner">Partnership</option>
+                    <option value="feedback">Product feedback</option>
+                    <option value="other">Something else</option>
+                  </select>
+                  <p class="err" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us a little about what you need&#x2026;" required></textarea>
+                <p class="hint">Include screenshots or links if it helps — we don't mind detail.</p>
+                <p class="err" aria-live="polite"></p>
+              </div>
+              <label class="form__check">
+                <input type="checkbox" name="consent" />
+                <span>I'm okay with StudyForge replying by email and storing my message for support purposes.</span>
+              </label>
+              <div>
+                <button type="submit" class="btn btn--primary btn--lg">Send message</button>
+              </div>
+              <p id="contact-success" class="form__success" role="status">Thanks — your message is in. Expect a reply from a real person within 1 business day.</p>
+            </form>
+          </div>
+
+          <div class="card" style="margin-top: 20px;">
+            <h3>Help yourself</h3>
+            <p class="muted">Most questions are answered in our <a href="faq.html">FAQ</a> or <a href="resources.html">Resources Library</a>. Both are kept current — no sad outdated docs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="nav__brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            StudyForge
+          </a>
+          <p>The calm, AI-powered study OS for students who want to actually enjoy college.</p>
+          <form id="newsletter" class="form" novalidate aria-label="Newsletter">
+            <div class="field">
+              <label for="nl-email" style="color:#fff;">Get monthly study tips</label>
+              <div style="display:flex; gap:8px;">
+                <input id="nl-email" type="email" name="email" placeholder="you@school.edu" required style="flex:1;" />
+                <button type="submit" class="btn btn--accent">Join</button>
+              </div>
+              <p class="err" style="color: var(--amber-400);"></p>
+            </div>
+            <p class="form__success">Thanks — check your inbox to confirm.</p>
+          </form>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul class="footer__list">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer__list">
+            <li><a href="resources.html">Study blog</a></li>
+            <li><a href="resources.html">Templates</a></li>
+            <li><a href="resources.html">Student guides</a></li>
+            <li><a href="contact.html">Help center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer__list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer__list">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&#169; <span id="year">2025</span> StudyForge Labs. Built as a college project.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
